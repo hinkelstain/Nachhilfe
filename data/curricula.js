@@ -104,7 +104,7 @@ const CURRICULA = {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_8, arbeitsblaetter: ARBEITSBLAETTER_MATHE_RS_8 },
         geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_RS_8, arbeitsblaetter: ARBEITSBLAETTER_GESCHICHTE_RS_8 },
         englisch: { label: "Englisch", lehrplan: LEHRPLAN_ENGLISCH_RS_8, arbeitsblaetter: ARBEITSBLAETTER_ENGLISCH_RS_8 },
-        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_8, arbeitsblaetter: [] }
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_8, arbeitsblaetter: ARBEITSBLAETTER_DEUTSCH_RS_8 }
       },
       "9": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_9, arbeitsblaetter: [] },
