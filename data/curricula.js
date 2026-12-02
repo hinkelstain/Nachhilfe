@@ -143,7 +143,7 @@ const CURRICULA = {
         geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_11, arbeitsblaetter: [] }
       },
       "12": {
-        mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_12, arbeitsblaetter: [] },
+        mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_12, arbeitsblaetter: ARBEITSBLAETTER_MATHE_GY_12 },
         geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_12, arbeitsblaetter: [] }
       },
       "13": {
