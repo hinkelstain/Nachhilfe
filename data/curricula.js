@@ -56,14 +56,16 @@ const CURRICULA = {
           label: "Mathematik",
           lehrplan: LEHRPLAN_MATHE_1_2,
           arbeitsblaetter: ARBEITSBLAETTER_MATHE_1_2
-        }
+        },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GS_12, arbeitsblaetter: [] }
       },
       "3-4": {
         mathematik: {
           label: "Mathematik",
           lehrplan: LEHRPLAN_MATHE_4,
           arbeitsblaetter: ARBEITSBLAETTER_MATHE_4
-        }
+        },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GS_34, arbeitsblaetter: [] }
       }
     },
     mittelschule: {
@@ -75,15 +77,18 @@ const CURRICULA = {
       },
       "6": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_MS_6, arbeitsblaetter: ARBEITSBLAETTER_MATHE_MS_6 },
-        gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_6, arbeitsblaetter: [] }
+        gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_6, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_MS_6, arbeitsblaetter: [] }
       },
       "7": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_MS_7, arbeitsblaetter: ARBEITSBLAETTER_MATHE_MS_7 },
-        gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_7, arbeitsblaetter: [] }
+        gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_7, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_MS_7, arbeitsblaetter: [] }
       },
       "8": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_MS_8, arbeitsblaetter: ARBEITSBLAETTER_MATHE_MS_8 },
-        gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_8, arbeitsblaetter: [] }
+        gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_8, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_MS_8, arbeitsblaetter: [] }
       },
       "9": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_MS_9, arbeitsblaetter: ARBEITSBLAETTER_MATHE_MS_9 },
@@ -91,14 +96,19 @@ const CURRICULA = {
       }
     },
     realschule: {
-      "5": { mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_5, arbeitsblaetter: ARBEITSBLAETTER_MATHE_RS_5 } },
+      "5": {
+        mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_5, arbeitsblaetter: ARBEITSBLAETTER_MATHE_RS_5 },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_5, arbeitsblaetter: [] }
+      },
       "6": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_6, arbeitsblaetter: ARBEITSBLAETTER_MATHE_RS_6 },
-        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_RS_6, arbeitsblaetter: [] }
+        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_RS_6, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_6, arbeitsblaetter: [] }
       },
       "7": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_7, arbeitsblaetter: [] },
-        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_RS_7, arbeitsblaetter: [] }
+        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_RS_7, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_7, arbeitsblaetter: [] }
       },
       "8": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_8, arbeitsblaetter: ARBEITSBLAETTER_MATHE_RS_8 },
@@ -116,19 +126,25 @@ const CURRICULA = {
       }
     },
     gymnasium: {
-      "5": { mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_5, arbeitsblaetter: [] } },
+      "5": {
+        mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_5, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GY_5, arbeitsblaetter: [] }
+      },
       "6": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_6, arbeitsblaetter: [] },
-        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_6, arbeitsblaetter: [] }
+        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_6, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GY_6, arbeitsblaetter: [] }
       },
       "7": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_7, arbeitsblaetter: [] },
-        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_7, arbeitsblaetter: [] }
+        geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_7, arbeitsblaetter: [] },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GY_7, arbeitsblaetter: [] }
       },
       "8": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_8, arbeitsblaetter: ARBEITSBLAETTER_MATHE_GY_8 },
         geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_GY_8, arbeitsblaetter: ARBEITSBLAETTER_GESCHICHTE_GY_8 },
-        englisch: { label: "Englisch", lehrplan: LEHRPLAN_ENGLISCH_GY_8, arbeitsblaetter: ARBEITSBLAETTER_ENGLISCH_GY_8 }
+        englisch: { label: "Englisch", lehrplan: LEHRPLAN_ENGLISCH_GY_8, arbeitsblaetter: ARBEITSBLAETTER_ENGLISCH_GY_8 },
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GY_8, arbeitsblaetter: [] }
       },
       "9": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_GY_9, arbeitsblaetter: [] },
