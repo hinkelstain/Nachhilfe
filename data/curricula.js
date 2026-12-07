@@ -65,7 +65,7 @@ const CURRICULA = {
           lehrplan: LEHRPLAN_MATHE_4,
           arbeitsblaetter: ARBEITSBLAETTER_MATHE_4
         },
-        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GS_34, arbeitsblaetter: [] }
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_GS_34, arbeitsblaetter: ARBEITSBLAETTER_DEUTSCH_GS_34 }
       }
     },
     mittelschule: {
