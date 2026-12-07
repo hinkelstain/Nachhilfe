@@ -78,7 +78,7 @@ const CURRICULA = {
       "6": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_MS_6, arbeitsblaetter: ARBEITSBLAETTER_MATHE_MS_6 },
         gpg: { label: "GPG (Geschichte/Politik/Geographie)", lehrplan: LEHRPLAN_GPG_MS_6, arbeitsblaetter: [] },
-        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_MS_6, arbeitsblaetter: [] }
+        deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_MS_6, arbeitsblaetter: ARBEITSBLAETTER_DEUTSCH_MS_6 }
       },
       "7": {
         mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_MS_7, arbeitsblaetter: ARBEITSBLAETTER_MATHE_MS_7 },
