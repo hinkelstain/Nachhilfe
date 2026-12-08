@@ -106,7 +106,7 @@ const CURRICULA = {
         deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_6, arbeitsblaetter: [] }
       },
       "7": {
-        mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_7, arbeitsblaetter: [] },
+        mathematik: { label: "Mathematik", lehrplan: LEHRPLAN_MATHE_RS_7, arbeitsblaetter: ARBEITSBLAETTER_MATHE_RS_7 },
         geschichte: { label: "Geschichte", lehrplan: LEHRPLAN_GESCHICHTE_RS_7, arbeitsblaetter: [] },
         deutsch: { label: "Deutsch", lehrplan: LEHRPLAN_DEUTSCH_RS_7, arbeitsblaetter: [] }
       },
